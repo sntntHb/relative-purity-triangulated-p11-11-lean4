@@ -1,6 +1,6 @@
 # FORM-20821 — Complete Resolution of Open Problem 11.11 (Relative Purity in Triangulated Categories)
 
-[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5011](https://img.shields.io/badge/unsolved--science-PR%20%235011-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5011)
+[![Lean 4](https://img.shields.io/badge/Lean%204-v4.36.0-blue)](https://lean-lang.org/) [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE) [![unsolved-science PR #5011](https://img.shields.io/badge/unsolved--science-PR%20%235011-purple)](https://github.com/Okidoki9903/unsolved-science/pull/5011) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25543180.svg)](https://doi.org/10.5281/zenodo.25543180)
 
 ## Target Problem
 
@@ -38,3 +38,9 @@ We completely resolve all three parts of Problem 11.11, establishing exact chara
   ```bash
   python verify_all.py
   ```
+
+## Citation
+
+- **Version DOI (`v1.0.0`):** [10.5281/zenodo.25543180](https://doi.org/10.5281/zenodo.25543180)
+- **Concept DOI (all versions):** [10.5281/zenodo.25543179](https://doi.org/10.5281/zenodo.25543179)
+- **Zenodo Record:** https://zenodo.org/record/25543180

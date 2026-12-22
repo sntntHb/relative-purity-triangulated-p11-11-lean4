@@ -1,0 +1,28 @@
+{
+  "title": "Complete Resolution of Relative Purity in Compactly Generated Triangulated Categories (Lean 4)",
+  "description": "<p>This work resolves all three parts of Open Problem 11.11 (pp. 345–346) of R. J. Pandey and A. K. Pandey, <em>Purity in Module Theory and Its Relatives: A Survey of Foundations, Recent Advances and Open Problems</em>, <em>Scholars Journal of Physics, Mathematics and Statistics</em> 13(10) (2026), 331–349, DOI <code>10.36347/sjpms.2026.v13i10.002</code> (<code>FORM-20821</code>). For compact objects G in a compactly generated triangulated category T, a triangle is G-pure if y_G : T → Mod(G) sends it to a short exact sequence; Problem 11.11 asks to describe G-pure-injectives, G-definable subcategories, and definable functors preserving G-purity.</p><p>We characterize G-pure triangles via (G ∪ ΣG)-phantom connecting maps (<code>gpure_iff_phantom</code>) and separate relative from absolute purity. First, via Brown representability B_G, splitting G-pure-injectives are summands of B_G(I₀) ⊕ Σ⁻¹B_G(I₁) (<code>splitting_gpure_inj_char_general</code>); without suspension closure, splitting and Hom-exact G-pure-injectivity separate (in D(𝔽₂) and D(ℤ)), while for suspension-closed G both equal B_G(I) ≅ B_(T^c)(R_G(I)) via right Kan extension (<code>gpure_inj_char_shift_closed</code>). Second, G-definable subcategories contain G⊥ and are G-iso-saturated, yet fail hull closure in general: in D(ℤ) with G = {ℤ[n]}, D₂ = {X : 2 · H*(X) = 0} is nonzero and G-definable while D₂ ∩ Pinj_G = {0} (<code>gdefinable_zero_gpure_inj_obstruction</code>). Third, definable functors preserving (G, H)-purity are characterized by phantom preservation and Serre-subcategory annihilation (<code>definable_functor_preserves_gpurity_equiv</code>).</p><p>Verified in <code>RelativePurityTriangulated.lean</code> (1,959 lines), a standalone zero-import <code>Init</code>-only Lean 4 (v4.36.0) file with zero custom axioms, paired with <code>verify_all.py</code>. GitHub: https://github.com/sntntHb/relative-purity-triangulated-p11-11-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "triangulated categories",
+    "relative purity",
+    "pure-injective objects",
+    "definable subcategories",
+    "Brown representability",
+    "phantom morphisms"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.36347/sjpms.2026.v13i10.002",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ]
+}
